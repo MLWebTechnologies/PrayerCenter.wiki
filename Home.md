@@ -1,3 +1,5 @@
+## PrayerCenter Wiki
+
 ### Creating Language Files
 
 When creating a new language file, a copy of the English language file has loaded by default to be used as a template. Within the language file, each line consists of a pair of strings separated by an equals sign like this:
